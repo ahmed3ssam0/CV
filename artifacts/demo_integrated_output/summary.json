@@ -1,0 +1,60 @@
+[
+  {
+    "image": "Acadian_Flycatcher_0033_29195.jpg",
+    "parent": "bird",
+    "parent_conf": 0.9998,
+    "segmentation_mask": "Acadian_Flycatcher_0033_29195_segmentation.png",
+    "detection_vis": "Acadian_Flycatcher_0033_29195_detection.png",
+    "det_conf": 0.9626,
+    "subclass_detected": "Sayornis",
+    "sim_detected": 0.4994,
+    "subclass_segmented": "Bank_Swallow",
+    "sim_segmented": 0.5322,
+    "subclass": "Bank_Swallow"
+  },
+  {
+    "image": "Acadian_Flycatcher_0056_29086.jpg",
+    "parent": "bird",
+    "parent_conf": 1.0,
+    "segmentation_mask": "Acadian_Flycatcher_0056_29086_segmentation.png",
+    "detection_vis": "Acadian_Flycatcher_0056_29086_detection.png",
+    "det_conf": 0.9303,
+    "subclass_detected": "Yellow_bellied_Flycatcher",
+    "sim_detected": 0.5262,
+    "subclass_segmented": "Acadian_Flycatcher",
+    "sim_segmented": 0.3993,
+    "subclass": "Yellow_bellied_Flycatcher"
+  },
+  {
+    "image": "american_bulldog_112.jpg",
+    "parent": "dog",
+    "parent_conf": 1.0,
+    "segmentation_mask": "american_bulldog_112_segmentation.png",
+    "subclass": "american_bulldog",
+    "subclass_conf": 0.9083
+  },
+  {
+    "image": "american_bulldog_140.jpg",
+    "parent": "dog",
+    "parent_conf": 1.0,
+    "segmentation_mask": "american_bulldog_140_segmentation.png",
+    "subclass": "american_bulldog",
+    "subclass_conf": 0.9185
+  },
+  {
+    "image": "Birman_126.jpg",
+    "parent": "cat",
+    "parent_conf": 1.0,
+    "segmentation_mask": "Birman_126_segmentation.png",
+    "subclass": "Birman",
+    "subclass_conf": 0.7746
+  },
+  {
+    "image": "Birman_75.jpg",
+    "parent": "cat",
+    "parent_conf": 0.9999,
+    "segmentation_mask": "Birman_75_segmentation.png",
+    "subclass": "Birman",
+    "subclass_conf": 0.6405
+  }
+]
